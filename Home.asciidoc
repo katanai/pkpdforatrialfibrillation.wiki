@@ -1,3 +1,5 @@
+image::https://www.google.com/url?sa=i&url=https%3A%2F%2Fpharmacy.uq.edu.au%2Fresearch%2Fclinical-pharmacy-and-pharmacometrics&psig=AOvVaw2-C0zsWLUSfFiIVAE8UcmN&ust=1602503582490000&source=images&cd=vfe&ved=0CAMQjB1qFwoTCJDx8Ji9rOwCFQAAAAAdAAAAABAW[resource: UQ School of Pharmacy]
+
 Case Study :  Personalized anti-coagulation: optimizing warfarin management using genetics and simulated clinical trials (Ravvaz et al)
 
 Resources (scientific paper, export data): https://pubmed.ncbi.nlm.nih.gov/29237680/
@@ -44,7 +46,7 @@ DVT: Fluvastatin: keep (atherosclerosis) from getting worse has 572 records sayi
 
 The rest: Weight, Height, Smoker, Target INR: International Normalized Ratio, Index
 
-IV. Models to be used
+IV. Models used in the case study
 
 *  Introduction to Pharmacometrics
 
