@@ -1,3 +1,6 @@
+Case Study :  Personalized anti-coagulation: optimizing warfarin management using genetics and simulated clinical trials (Ravvaz et al)
+Resources (scientific paper, export data): https://pubmed.ncbi.nlm.nih.gov/29237680/
+
 I. Introduction
 
 There are conflicting results with clinical trials testing pharmacometrics-guided warfarin therapies for patients with atrial fibrillation. Patient safety is at stake when warfarin is not prescribed appropriately.
