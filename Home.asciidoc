@@ -46,14 +46,14 @@ The rest: Weight, Height, Smoker, Target INR: International Normalized Ratio, In
 
 IV. Models to be used
 
-A. Introduction to Pharmacometrics
+*  Introduction to Pharmacometrics
 
 [image of pharmacometrics]
 
 The multidisciplinary field of pharmacometrics is an applied quantitative field that panders to the interpretation of pharmacological observations. It is a plausible bridge between observation collection and the understanding of medical science. In application, a pharmacometrics implementation involves mathematical and statistical models to aid in answering vital questions within this field. Mixed-effects models became a primary analysis for population-based pharmacometrics modeling (PK/PD) given the competence of this model to handle sparse data. In
 In more depth, pharmacometrics contains pharmacostatistical modeling and simulation techniques that are considered for a wide variety of drug-response and relationships in pharmacotherapy.
 
-B. Bayesian Network Modeling
+* Bayesian Network Modeling
 [IMAGE]
 
 Bayesian network is a probabilistic statistical model that portrays the relationships and conditional dependencies between attributes via a mechanism called DAG, short for “Directed Acyclic Graph” from the observed data. Structural learning within a belief network is performed by the definition of the score metric and the search algorithm with a good amount of learning and training for a plausibly accurate DAG result. Outcomes from the BNM conditional probability of each vertex given its codependent variables.
@@ -66,13 +66,14 @@ R Package used: BNlearn
 
 BnLearn is an R package that caters to Bayesian Network Structure Learning, Parameter Learning and Inference. Given that the dataset is a mixed type with categorical and numerical variables, a conditional gaussian distribution is implemented. CPTs and DAGs were the most prominent outcomes that were vital in understanding the population observed.
 
-C. Population PK/PD Analysis
+*  Population PK/PD Analysis
 [IMAGE]
 
 Population PK/PD short for Pharmacokinetic and Pharmacodynamic modeling framework is a significant methodology for quantitating and explaining variability in drug exposure and response, especially for drug therapies that rely heavily on individualized dosage.
 PK/PD models approximate both temporal and quantitative aspects of drug response. This helps us to distinguish the time delay of drug response. This compound model can aid in recommending a dosage that is tailor-fit for a subpopulation for any targeted INR. It is, however, highly dependent on supplemental tools to solve a set of differential equations prior to any predicted outcome to manifest. It is not a stand-alone tool that can hinder the initial exploration of such a model.
 
-D. Mixed Effects Modeling
+*  Mixed Effects Modeling
+
 [IMAGE]
 A mixed model is a statistical model that represents the relationship between a response variable and independent variables with coefficients that can change to one or more grouping variables. In this project, the genetic markup that is direct effectors in the drug response are grouped together “VKORC1.1173. and CYP2C9” while the “TARGET_INR” with ~ “DOSE” is regarded as the response variables. In the mixed-effects modeling, the data points portrayed their co- interdependence. Within the mixed-effects model, there are the fixed effects and the random effects, also known as the variance components model. In biostatistics, fixed effects refer to “population-average” and random effects to “individual-specific effects”. The fixed effects assumption can be summarized in this question “What is the best estimate of the dosage regimen?” and the random effects assumption will try to answer the question “What is the average treatment effect given these unique genetic markups?”. The maximum likelihood approach is used in this analysis given that the random effects absorb all possibilities what has been and could be.
 
