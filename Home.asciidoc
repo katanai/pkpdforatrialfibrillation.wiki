@@ -1,0 +1,45 @@
+Case Study :  Personalized anti-coagulation: optimizing warfarin management using genetics and simulated clinical trials (Ravvaz et al)
+
+Resources (scientific paper, export data): https://pubmed.ncbi.nlm.nih.gov/29237680/
+
+I. Introduction
+
+There are conflicting results with clinical trials testing pharmacometrics-guided warfarin therapies for patients with atrial fibrillation. Patient safety is at stake when warfarin is not prescribed appropriately.
+Warfarin, an oral drug that caters to the condition of AF, is prescribed in such as a type of anticoagulant medication that helps prevent clots from forming in the blood. It relies heavily on the genetic markup and other biomarkers for an optimal drug dosing recommendation. Given that the genetic markup of each individual is fairly unique, this proposes a unique challenge for the medical community to develop a standard prescription recommendation across diverse populations. It is also time-consuming and perhaps difficult to implement, in a whole healthcare sphere that is, personalized one-to-one sequential diagnosing. This opens a unique opportunity for an exploration of whether precision medicine of “Subpopulation” can balance the need for personalized prescription on an individual level vs. standardization of gene-reliant drug prescription on a bigger spectrum.
+
+II. Background studies
+
+The paper “personalized Anticoagulation Optimizing Warfarin Management Using Genetics and Simulated Clinical Trials” by Ravvaz et al. (2014) is heavily based on the paper by Hamberg et. Al (2007) titled “PK- PD Model for Predicting the Impact of Age, CYP2C9, and VKORC1 Genotype on Individualization of Warfarin Therapy”. The later paper focused on the characterization of the relationship between warfarin concentrations and INR (International Normalized Ratio) response to indicate plausible predictions for “dose individualization”. Consequently, it aided in the formulation of the 5-arm protocols which is a neural network of 1 hidden layer which accepts partitioned synthetic dataset called Clinical Avatars from different nodes. The predicted outcome is INR which is calculated from the ratio of a patients’ prothrombin time to a normal (control) sample, raised to the power of the International Sensitivity Index (ISI) value for the analytical system used.
+
+The Study Design constitutes of 5 phases:
+
+----
+Medical Records extracted from Aurora Hospital Network, Bayesian Network model patient records, Synthetic dataset aka. Clinical AVATARS, cohorts without replacement into 5 arm protocol, aggregation, and compare outcomes for targeted subpopulations.
+----
+
+
+III. Data Description
+
+The dataset is a data.frame with 5,700 observations of 15 variables, with a mix of categorical and numerical variables. They are derived from a hospital facility called Aurora HealthCare in Milaukee, Wisconsin USA. The study population in this dataset was extracted from longitudinal EMRs of patients with Atrial Fibrillation who were taking Warfarin over a period of 2002 to 2012. Without doubt, this patient dataset is de-identified. The attributes are classified into Biodata, Drug prescription, and Genotypes. One major hindrance of this dataset is the lack of “time” stamps and “concentration” level. It became a root issue in the future analysis conducted in this
+ 
+project. A less than optimal “work-around” is established to extract estimations and genetic variation to individual-based analysis.
+
+----
+The most significant attributes are:
+----
+
+
+Biodata:
+
+Race: Asian with 1634 obs., African American with 462 obs., , Unknown, 482 obs, and White
+with 3122 obs.
+Age: 1st Qu: 55.00, Mean: 64.14, Median: 65.00, 3rd Qu.: 75.00, and the Max. Age observed is 95.00 Gender: Female with 2373 obs., and Male with 3327 obs. Genotypes:
+CYP2C9 is a gene that provides instructions for making an enzyme that breaks down warfarin, with 4165 obs. On *1/*1 (normal warfarin response), 737 on *1/*2, 554 obs. On *1/*3, 56 obs. On *2/*2, 99 obs. On *2/*3 and. Finally 89 obs. On *3/*3 (abnormal warfarin response)
+ 
+VKORC1..1639 encodes for the enzyme: Vitamin K epOxide Reductase Complex (VKORC) subunit 1. It is responsible for reducing vitamin K 2,3-epoxide to its active form. This is crucial for blood clotting. A/A has 1821 observations, A/G has 1904 observations and G/G has 1975 observations.
+
+Drug Prescription:
+
+DVT: Fluvastatin: keep (atherosclerosis) from getting worse has 572 records saying Yes, and 5128 observations that didn’t take it. Amiodarone: Anti-arrhythmic Agent has 1715 observations with a Yes and 3985 records who didn’t take it.
+
+The rest: Weight, Height, Smoker, Target INR: International Normalized Ratio, Index
